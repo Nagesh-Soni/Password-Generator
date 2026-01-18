@@ -1,16 +1,40 @@
-# React + Vite
+🔐 Password Generator
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple and elegant Password Generator built using React and Tailwind CSS.
+It generates secure passwords with options for length, numbers, and special characters, along with a smooth copy-to-clipboard feature and toast notification.
 
-Currently, two official plugins are available:
+✨ Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Adjustable password length
 
-## React Compiler
+Include numbers
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Include special characters
 
-## Expanding the ESLint configuration
+One-click copy to clipboard
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Toast notification on copy
+
+Clean and professional dark UI
+
+Responsive design
+
+🛠️ Tech Stack
+
+React (Hooks)
+
+Tailwind CSS
+
+JavaScript (ES6)
+
+🚀 How to Run
+npm install
+npm run dev
+
+📂 Main Component
+
+Pass.jsx – Password generator logic and UI
+
+👤 Author
+
+Nagesh Soni
